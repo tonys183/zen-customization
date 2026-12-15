@@ -15,11 +15,11 @@ Catppuccin Mocha Red styling for Zen Browser in dark mode. It centers the logo a
 C:\Users\USERNAME\AppData\Roaming\zen\Profiles\PROFILE\chrome
 ```
 
-Replace `USERNAME` with your Windows username and `PROFILE` with the full name of your Zen profile folder. To find your active profile, open `about:support` in Zen and click **Open Folder** next to **Profile Folder**. [Zen Browser profile guide](https://docs.zen-browser.app/guides/manage-profiles)
+Replace `USERNAME` with your Windows username and `PROFILE` with the full name of your Zen profile folder. To find your active profile, open `about:support` in Zen and click **Open Folder** next to **Profile Folder**.
 
 ## Installation
 
 1. Create a folder named `chrome` inside your Zen profile folder if it does not already exist.
 2. Place [`userContent.css`](userContent.css) and [`logo.svg`](logo.svg) together inside `chrome`. If you already have a `userContent.css` file, merge the stylesheet into your existing file to keep your custom rules.
-3. In `about:config`, set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true`. [Zen Browser customization guide](https://docs.zen-browser.app/guides/live-editing)
+3. In `about:config`, set `toolkit.legacyUserProfileCustomizations.stylesheets` to `true`.
 4. Restart Zen Browser and use a dark color scheme to see the changes.
